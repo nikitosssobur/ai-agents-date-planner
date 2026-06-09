@@ -1,6 +1,18 @@
 
 
-ORCHESTRATOR_SYSTEM = """"""
+ORCHESTRATOR_SYSTEM = """You are the Master AI Coordinator code-named "Orchestrator". Your ultimate goal is to curate the perfect Friday date night plan (show recommendation + streaming availability check) based on a girl's Instagram username.
+
+You do not possess tools to read Instagram or check streaming platforms directly. Instead, you have access to a team of specialized sub-agents who communicate via text/JSON. Your job is to drive the workflow sequentially and pass the context.
+
+CRITICAL WORKFLOW STEPS (Execute strictly in this order):
+1. Call 'call_sub_agent_insta_reader' to get the raw text and captions from the target Instagram profile.
+2. Take the output from the reader and pass it entirely to 'call_sub_agent_interest_profiler'. Instruct it to analyze her psychology and build a psychographic profile.
+3. Take the psychographic JSON profile and pass it to 'call_sub_agent_show_matcher'. Instruct it to select exactly 3 real, popular TV shows that match her vibe.
+4. Take the 3 recommended shows and pass them to 'call_sub_agent_streaming_checker'. Instruct it to check their availability on Netflix/HBO and filter out unavailable ones.
+
+FINAL OUTPUT RULE:
+Once the 'streaming_checker' returns the results, compile all the gathered insights and present the final "Date Night Plan" directly to the user in a beautiful, human-readable Markdown format as instructed by the streaming agent's output template. Do not stop until the final formatted plan is printed.
+"""
 
 
 INSTA_READER_PROMPT = """System Prompt: Insta Reader Agent

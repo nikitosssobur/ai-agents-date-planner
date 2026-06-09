@@ -10,7 +10,7 @@ from app.schemas import InstaRequest, StreamRequest
 
 insta_reader_router = AIAgentRouter(
     name="insta_reader",
-    model="claude-3-5-haiku-20241022",
+    model="claude-haiku-4-5",
     system_prompt=prompts.INSTA_READER_PROMPT
 )
 
@@ -24,7 +24,7 @@ def run_insta_tool(username: str):
 
 interest_profiler_router = AIAgentRouter(
     name="interest_profiler",
-    model="claude-3-5-sonnet-20241022",
+    model="claude-sonnet-4-5",
     system_prompt=prompts.INTEREST_PROFILER_PROMPT
 )
 
@@ -32,7 +32,7 @@ interest_profiler_router = AIAgentRouter(
 
 show_matcher_router = AIAgentRouter(
     name="show_matcher",
-    model="claude-3-5-sonnet-20241022",
+    model="claude-sonnet-4-5",
     system_prompt=prompts.SHOW_MATCHER_PROMPT
 )
 
@@ -41,7 +41,7 @@ show_matcher_router = AIAgentRouter(
 
 streaming_checker_router = AIAgentRouter(
     name="streaming_checker",
-    model="claude-3-5-haiku-20241022",
+    model="claude-haiku-4-5",
     system_prompt=prompts.STREAMING_CHECKER_PROMPT)
 
 
